@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-02</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-02.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-02.md</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+      <description>自进化的数据侧出现两条可复用做法：EnvOpt 把&quot;环境生成&quot;从孤立尝试改成可追溯的闭环数据改进，在 τ²-Bench 上给 Qwen3-4B 带来 +18.71pp，而通用 agent 基线不升反降；OPSE 让模型自己出题、用特权 hint 的学习价值筛选数据，零外部语料下 Qwen3-4B 三轮从 55.7% 升到 62.6%。同一天，Gemini 4 Carbon/Argon 标准价翻倍，开放权重的 Ergo 用 $1/$3 与每任务 $1.41 切入编程 agent——能力价格与单位成本正在同时被重估。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-01</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-01.md</link>
