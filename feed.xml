@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-03</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-03.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-03.md</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <description>一份 11 个设置的系统对照把 harness 的&quot;预设&quot;第一次变成可计价的成本项：只给 shell、自管内存与计量的 Freehand 在三个前沿模型族上全部超过 Codex、Claude Code、Gemini CLI，平均 +5.1 分、成本低 49%，而弱模型上原厂 harness 仍然更好；多智能体的短板则被定位到信息交接——7 个前沿模型 702 场协作里任务分接近满分，漏交私有约束却让接管成功率从 100% 掉到 45.6%。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-02</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-02.md</link>
