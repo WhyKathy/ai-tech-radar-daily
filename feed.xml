@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-05</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-05.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-05.md</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <description>两项研究同时给&quot;自进化&quot;降温：HarnessTax 用八个模型、三套生产 harness、四个基准证明 harness 主要改变成本而非成功率，Codex 开启子代理成本涨 3 倍而成功率不动；Waiting for Gödel 区分编辑者与被编辑对象后发现，演化出的编辑者并不稳定地产出更优编辑，只是每次编辑的 token 更少。模型侧，Qwen4-35B-A3B 以 Apache 2.0 开放 35B/3B 激活的多模态 MoE，把 100 万上下文的 KV 缓存压到单卡 8 GiB。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-04</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-04.md</link>
