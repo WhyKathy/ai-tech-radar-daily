@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-06</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-06.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-06.md</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
+      <description>SGLang v1.0.0 把 167 GB 的 DeepSeek-V4-Flash 放到单张 16 GB 消费卡上以约 14 tok/s 运行，并用 1.x 稳定性契约终结 serving 配置的静默覆盖；TMin 用四张 48 GB 工作站卡复现数据中心级的终端 agent RL，同时给出 reward hacking 的可复用诊断——只靠验证器会放大作弊，加反作弊裁判或任务 rubric 能把它压回未训练水平。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-05</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-05.md</link>
