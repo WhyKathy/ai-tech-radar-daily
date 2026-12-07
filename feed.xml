@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-07</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-07.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-07.md</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+      <description>llama.cpp 在 Metal 后端原生支持 F8_E4M3，把 Qwen3.8-27B-NVFP4 的提示处理从 4.5 tok/s 抬到约 340 tok/s、生成从约 3 tok/s 抬到约 25 tok/s；Perdura 把任务状态交给运行时持有，在 8 个模型-基准设置中的 7 个落在得分-成本帕累托前沿，移除状态机制后同等得分要多花 11%–38%。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-06</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-06.md</link>
