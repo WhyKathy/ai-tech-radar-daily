@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-08</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-08.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-08.md</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+      <description>CoEvo-RSI 把模型侧与 harness 侧的更新配成同一循环、按对应方最近一次改动对任务的实测影响分配信用，四个基准 40 轮持续改进而多个已发表分配策略饱和或下降；vLLM 用 `VLLM_BATCH_INVARIANT=1` 把 Qwen4-35B-A3B 推理端与训练端的对数概率偏差从 97.8% 的 token 存在偏差压到 0/682,536 零比特偏差，代价是采样吞吐降到 92.7%。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-07</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-07.md</link>
