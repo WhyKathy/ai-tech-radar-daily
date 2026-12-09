@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-09</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-09.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-09.md</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+      <description>Armil 把自托管优化器对自身服务栈的改写接入独立算子验证与自动晋升：DeepSeek V4.1 Flash 八卡栈 11 次晋升后吞吐提升 10.17 倍，而回放筛检放行的错误反向内核使最终验证损失升高 9.1%–9.5%，独立验证在第一代即拦截。GitHub Copilot Fusion 用逐轮工作流路由在 Artificial Analysis 编码智能体指数取 60 分、每任务 4.13 美元，并把模型切换约束在缓存边界内。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-08</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-08.md</link>
