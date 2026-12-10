@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-10</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-10.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-10.md</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+      <description>Anthropic 与 Okta、OpenAI 的工程师把智能体身份写成 OAuth 扩展并提交 IETF：每个部署签发写明 agent 与所属组织的短期凭证、按范围授权、可单独撤销；SGLang 让流式会话把每一轮 KV 发布到共享前缀缓存，分支请求的 prefill 从 375 降到 63 token、吞吐从 2723 升到 3005 token/s，代价是无分支时损失 1–12%。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-09</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-09.md</link>
