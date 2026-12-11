@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-11</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-11.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-11.md</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>Anthropic 用 50 个 Claude 智能体的受控实验把多智能体协作失败拆成五类，并给出对照数据：规定性指令把 8 小时共享限额下的紧急修复完成率从 20% 拉到 100%，而收费、同伴制裁等激励手段基本无效、群体还会不断增殖规则；RSI-Exam 1.0 用隐藏输入测&quot;研究方法改进是否泛化&quot;，19 个模型-框架系统里最强的 GPT-6.2 Astra + Codex 只得 48.7 分，全部系统隐藏集都低于可见集。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-10</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-10.md</link>
