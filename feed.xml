@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-13</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-13.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-13.md</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+      <description>窗口内的进展集中在&quot;如何验证自进化是否真的发生&quot;：HarnessWeaver 把模型与 harness 的联合修订做成可准入的适应单元，首次遇到任务成功率提高 25.3 个百分点、在线 token 减少 65.5%；acemd-engine 用不可修改的验证器两次拦下&quot;测试太弱才通过&quot;的更快版本；RSIGames-PlayBench 把自我学习收益拆成规则与换执行器两部分，+3.94 分中 +3.08 来自后者；Anthropic 首次书面给出 AI 加速自身研发跨过内部阈值的拟合数字（AECI 斜率 2.17 倍），并把下一代预训练推迟至少六周。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-12</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-12.md</link>
