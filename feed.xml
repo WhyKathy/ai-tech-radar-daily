@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-15</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-15.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-15.md</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+      <description>窗口内最硬的进展集中在&quot;把 harness 自改进做成可验证、可计价的工程&quot;：HarnessWorld 用世界模型预测编辑效果，实测任务执行减少逾 60%、GPU 时降 44.2%；RedRSI-Serve 以无损校验加热替换把生产推理引擎的每次验证延迟最多压低 90%；Improving the Improver 给出反证——让 agent 改写&quot;改写自身 harness 的那个 agent&quot;，收益跨代波动而不复合。同期 DeepSeek V4.1-Flash-1214 以 MIT 权重开源，并把&quot;给自己写算子、搭训练框架&quot;设为训练目标，昇腾算子解决率由 1017 版的 50.0% 升至 65.3%。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-14</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-14.md</link>
