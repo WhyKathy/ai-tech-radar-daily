@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-16</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-16.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-16.md</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+      <description>窗口内最硬的两条都落在&quot;自进化如何被约束&quot;上：Zevo 把自我改进从 harness 调到完整模型开发生命周期，在 14 组运行、3,224 GPU 小时后于留出集超过起始模型 11.79 个百分点、超过人类训练参考 4.57 个百分点并开源全部轨迹；Onus 给出无验证器场景下&quot;证明更优才保留&quot;的准入规则，把保留最高分候选所接受的纯噪声从 30% 压到 0.07%。同期 RSI-Drift 显示环境静默变更后专有模型同任务准确率由 91–100% 跌至 41–60%，且逾 83% 的错误结果被报为完成。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-15</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-15.md</link>
