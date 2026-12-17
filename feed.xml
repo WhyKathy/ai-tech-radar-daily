@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-17</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-17.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-17.md</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+      <description>窗口内最硬的两条都落在&quot;自进化如何被训练与验收&quot;上：Sage Evolve 用与训练解耦的动态题库做能力观测，开源双循环框架把 35B MoE 推到 RULER 128K 97.8；TraceGym 把 agent 的失败直接合成成可执行训练环境，把 Terminal-Bench 2.1 成功率从 48.8% 抬到 56.2%，高于同池强化学习的 50.3%。同期 RSI-Index 把 13 个基准的 104 个长周期任务压到统一加权尺，728 次运行显示 Opus 5.5 与 Sonnet 5.5 仅差 0.14 分，却掩盖最高 50 分的跨基准分歧。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-16</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-16.md</link>
