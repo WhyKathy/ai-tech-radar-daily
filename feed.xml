@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-18</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-18.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-18.md</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <description>窗口内最硬的两条落在&quot;自进化 harness 怎么选方向&quot;与&quot;多智能体怎么训练&quot;上：NavRSI 用动态 Pareto 前沿在效用、安全、token 与工具调用成本之间选优化方向，30 个设置中 23 个取得最高前沿超体积、中位改进 23%；Perplexity 开源 321B 的 Hydra 1 Flash，用异步多智能体强化学习训练共享权重的同伴团队，团队从 1 扩到 4 把 WANDR 均分从 65.5% 推到 80.6%、建模延迟从 97 分钟降到 69.3 分钟。推理侧，Reprise 在上下文压缩后复用工具响应缓存，SWE-Bench Pro 与 BrowseComp-Plus 上精度距全量重算 1.66% 以内，较最强复用基线最多把超时率降低 47.17%。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-17</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-17.md</link>
