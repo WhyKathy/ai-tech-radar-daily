@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-19</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-19.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-19.md</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+      <description>两天里最值得看的是自进化与上下文管理两端的可审计化：Recurva 把递归自改进拆成可执行、可审计的嵌套循环，并测出两层 harness 改进只在有客观在线反馈的 CyberGym 上生效（28.47%→42.87%）；Self-Induced Livelock 在六个已发布 harness 里复现了压缩式上下文管理导致的死循环，单次空转送出 1.32 亿输入 token。模型侧，Google 以与 Gemini Hydrogen 相同的每百万输入 1.50 美元、输出 7.50 美元发布 Gemini Helium，最强制思考档把 AA 智能指数从 50 推到 55；实时语音侧，Meta Muse Realtime Voice 以 87 分、每小时输入音频 1.41 美元进入语音到语音 API，OpenAI GPT-Live-1.2 把全双工视频做进默认语音模型。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-18</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-18.md</link>
