@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-20</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-20.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-20.md</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
+      <description>窗口内两条改变做法的结果来自&quot;用模型做工程&quot;的两端：OpenAI 与 Etched 让模型仅凭架构文档在 28 小时内把 Kimi-K3 内核优化到 97% roofline、并把陌生人硬件上的 decode 提到 116%，把内核移植从数周压到数小时；Google 的 Cogentic 多智能体系统把近似纳什均衡的保证从 1/3 推到 1/5、给出整数分解首个被证明达 LN[1/3] 指数的算法，结果经专家或 Lean 4 核验。政策侧，Anthropic 宣布从下个 Opus 起阻止外部用户用 Claude 做 LLM 预训练研究。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-19</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-19.md</link>
