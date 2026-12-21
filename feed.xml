@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-21</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-21.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-21.md</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周末窗口内最有价值的进展来自生产系统与可复用方法两端：DeepSeek 首次公开 3FS 系统论文，给出 V4 系列在生产环境的 KV 缓存命中率（V4-Flash 约 95.0%、V4-Pro 97.6%）与按命中率测算的成本曲线；SubtleLens 把 harness 演化做成多分支提议—独立核验的准入结构，在四个模型家族上给出迁移结果与 token 成本的分化。监管侧，美参议院一致通过打包出口管制法案送众议院，最终文本尚未公开。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-20</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-20.md</link>
