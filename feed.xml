@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-22</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-22.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-22.md</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>Claude Opus 5.6 与 Sonnet 5.6 在 API 单价不变下把 FrontierCode 2.0、Terminal-Bench 4.1 推到新高位；InScribe 与多智能体群控制实验分别给出把 harness 收益内化进权重、用工作区与所有权替代通信堆叠的可复用做法；美国众议院以 331:0 通过 S.6088，把芯片出口管制从行政令改写成成文法。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-21</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-21.md</link>
