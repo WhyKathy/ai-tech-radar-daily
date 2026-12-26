@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-26</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-26.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-26.md</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>自进化 harness 进入闭环与留出集双重检验：RSI-Galaxy 把可验证任务规模化并内化进 27B 权重，RSIBench 揭示同一模型在训练任务涨分、留出集掉 8.33 个百分点的分裂；推理侧 vLLM v0.36.0 与 2KB 共享 KV token、Rivus 远程 KV 同时改写吞吐与显存边界；Hy4.1 flash 以 12B 激活开放权重并维持低价。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-25</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-25.md</link>
