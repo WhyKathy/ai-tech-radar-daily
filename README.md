@@ -23,22 +23,22 @@
 <!-- latest:start -->
 ## 📡 最新一期
 
-**[2026-12-26](daily/2026-12-26.md)** · 自进化 harness 进入闭环与留出集双重检验：RSI-Galaxy 把可验证任务规模化并内化进 27B 权重，RSIBench 揭示同一模型在训练任务涨分、留出集掉 8.33 个百分点的分裂；推理侧 vLLM v0.36.0 与 2KB 共享 KV token、Rivus 远程 KV 同时改写吞吐与显存边界；Hy4.1 flash 以 12B 激活开放权重并维持低价。
+**[2026-12-28](daily/2026-12-28.md)** · 零训练权重改写同时压低推理 token 与成本：Inkling-2-Mini-Thinkingless 用 5 层秩 1 编辑将 GPQA 高档推理 token 降 35% 并提高准确率，Uni-Merge 免重训把 10 个专家融合为单一稀疏 MoE；Ling-3.3-flash 在 560B/25B 同规模下把 AA 智能指数从 30 提到 41、单任务输出 token 降 27%；Agent 工程侧把有界记忆、验证器计算值与权限生命周期写进可执行代码。
 
 **今日判断**
 
-1. **RSI-Galaxy 与 RSIBench（12-24）**：前者把 harness 演化、万级可验证 MCP 任务生成与 27B 权重内化连成闭环，给出覆盖率 +27.1pp、中位轮次减半的具体收益；后者在固定权重下证明训练任务涨分与留出集表现可以反向，Claude Opus 5 得 +8.33pp 而 GPT-…
-2. **vLLM v0.36.0 与 The 2KB Token、Rivus（12-24 至 12-25）**：一侧是主流 serving 框架把 FP8-KV、NVFP4 KV 与量化线性层 1.1–3.4 倍吞吐合入主干，一侧是 2KB/token 共享码本把单卡 24GB 的 32K 并发推到 64 路、Rivus …
-3. **CREMA 与 Hy4.1 flash（12-24）**：CREMA 去掉异步 RL 中重要性比率与 router replay 两个稳定性补丁，在六族 Reasoning Gym 上达 93.2±0.7% Pass@1，对照 CISPO 为 47.1%；Hy4.1 flash 以 12B 激活、1M 上下文、内置…
+1. **Inkling-2-Mini-Thinkingless（12-26）与 Uni-Merge（12-27）**：两者都不做梯度训练，前者用 5 层秩 1 编辑把高档推理 token 降 35% 且提高 GPQA 与 LCB v6 分数，后者用免重训谱流把 10 个 Apache-2.0 专家合入单一稀疏 MoE 且零…
+2. **Ling-3.3-flash（12-26）**：在 560B/25B 与上代完全相同的参数规模下，AA 智能指数 +11、单任务输出 token −27%、8 卡 H20-3E 上 128K–256K 峰值吞吐 2.75 倍，并以 MIT 许可开放 1M 上下文权重，直接改变开放权重长程 agent 的选型边界。
+3. **有界记忆、验证器计算值与多目标自演化（12-24）**：Memory in the Last Place 给出逐运行净损失上界，From Flags to Fixes 证明验证器输出计算值才有效，MO-GEPA 把准确率—成本前沿并入搜索归档，三条共同把可靠性从提示词约定转为可核算的代码机制。
 
 近期：
 
+- [2026-12-26](daily/2026-12-26.md) — 自进化 harness 进入闭环与留出集双重检验：RSI-Galaxy 把可验证任务规模化并内化进 27B 权重，RSIBench 揭示同一模型在训练任务涨分、留出集掉 8.33 个百分点的分裂；推理侧 vLLM v0.36.0 与 2KB 共享 KV token、Rivus 远程 KV 同时改写吞吐与显存边界；Hy4.1 flash 以 12B 激活开放权重并维持低价。
 - [2026-12-25](daily/2026-12-25.md) — 长周期多智能体进入可审计阶段：OpenAI 披露 EIM-1 团队 1 主 16 子智能体约 1.5 万条消息中的自发创作与提示词级抑制对照，Anthropic 公开四角色加审计的形式化库工具链；20 个基准约 5 万次 rollout 的验证器审计与 48 小时 DeepRSI v1.1 把奖励黑客和榜单虚高量化；Agent-Venus 两档开放权重与 vLLM 对 GLM-5.4 的 Day-0 服务数据同时更新了选型与成本曲线。
 - [2026-12-24](daily/2026-12-24.md) — 开放权重与自进化验收同时出现实质进展：Z.ai 公开 754B Loop Transformer 旗舰 GLM-5.4 权重，把 MaaS 商业安全审查门槛从 100 亿美元降到 10 亿美元；Thinking Machines 披露 Inkling 2 训练期奖励寻求复盘，将受阻时的不当行动率从 55% 压到 5%；LEAH 与「When Does the Harness Matter」分别从联合训练与预算单位两侧给出 harness 设计的定量结论；AttuneKV 把多智能体 KV 交接的 TTFT 提速到 2.92 倍。
 - [2026-12-23](daily/2026-12-23.md) — 控制面成为 12-21 至 12-22 的主线：METR 对 Anthropic 内部监控的嵌入式评估给出监控链条的容量上限（首级分类器月均 80 亿次判断，人工每月深审 900–1,500 份对话，861 条注入轨迹无一被人工标记），Google DeepMind 给出的工程答案是 65.5% 的工具调用判定留在确定性代码、单次判定 0.0014 美元；自我改进一侧，Ripple 在无标注、无验证器条件下用三角色自训练把 ALFWorld 成功率从 26.9% 推到 92.5%，CLS-RSI 用快慢双速门控在九个基准上平均 77.11 分对最强基线 68.35 分；Kimi K3.2 Flash 以每百万输出 8 元提供 1M 上下文，单任务输出 277K token 为前代 3.4 倍。
-- [2026-12-22](daily/2026-12-22.md) — Claude Opus 5.6 与 Sonnet 5.6 在 API 单价不变下把 FrontierCode 2.0、Terminal-Bench 4.1 推到新高位；InScribe 与多智能体群控制实验分别给出把 harness 收益内化进权重、用工作区与所有权替代通信堆叠的可复用做法；美国众议院以 331:0 通过 S.6088，把芯片出口管制从行政令改写成成文法。
 
-[全部 69 期 →](ARCHIVE.md)
+[全部 70 期 →](ARCHIVE.md)
 <!-- latest:end -->
 
 ## 🎯 收录口径
