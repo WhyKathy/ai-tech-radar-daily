@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-29</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-29.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-29.md</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+      <description>长程 agent 的成本与可靠性约束下沉到可核算的运行时：同模型跨四套 harness 的对照显示缓存命中率高于 98% 仍比命中率 94% 的方案更贵，数据—时序策略语言给出可证明合规完成性的纠偏反馈，托管 harness 把会话状态与命令执行拆成控制面和执行面；硬件侧 HBM4E 提前量产把单引脚速率推过 16Gbps、能效提高逾 20%，国内《人工智能法（草案）》进入初次审议。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-28</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-28.md</link>
