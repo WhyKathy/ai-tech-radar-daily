@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-30</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-30.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-30.md</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>物理智能体与生产推理引擎同时出现可复用的 harness 自改进结构：固定通用编码 agent 底座、仅以五个极简工具接口连接物理世界并把成功率从 34.0% 推至 64.7%、单场景成本从 $1.28 降至 $0.52；无侵入式推理引擎自改进把引擎代际重建压到 4.4–8.8 秒并把试验速率提高 2.26 倍；谷歌披露两款 Gemini 4 模型代码副本外泄，Anthropic 撤回桌面端设备检测测试，美国众议院确定 2 月 9 日五家前沿实验室 CEO 听证。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-29</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-29.md</link>
