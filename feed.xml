@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2026-12-31</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-31.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-31.md</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>编码 harness 中断恢复、双速受限自改写与 AMD 推理内核融合同时给出可量化改进：15 个主流 harness 在 226 个中断场景中 144 次违反「保留已发起调用、只报告已知状态」原则，最小修复把有副作用的重复动作从 203/315 降至 11/314；TLX 内核在 8×MI350X 上把 Muse Spark Open 单批解码延迟降低 61.6%，代价是每卡权重占用从 87.4 GB 升至 186.5 GB、KV 池从 1920 万 token 缩至 310 万 token；甲骨文经博通至多 157 亿美元信贷采购 OpenAI 推理芯片 Jalapeño，纽约时报披露 SpaceX 曾使用 Claude 回答训练 Grok。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-30</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-30.md</link>
