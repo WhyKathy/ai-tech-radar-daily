@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2027-01-01</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2027-01-01.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2027-01-01.md</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0800</pubDate>
+      <description>Grok 5 beta 以 1.8 万亿参数循环 Transformer 和每百万 token $2/$6 定价进入前沿模型选型，Gemini 3.8/3.6 Flash 付费价同日翻倍，EviMap 与 SAGA 分别给出自改写 harness 的误判证据与对抗验证准入结构；美国《2026年出口管制现代化法案》于 1 月 1 日自动成法。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2026-12-31</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2026-12-31.md</link>
