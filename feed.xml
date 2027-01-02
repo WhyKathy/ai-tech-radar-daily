@@ -5,7 +5,14 @@
     <link>https://github.com/WhyKathy/ai-tech-radar-daily</link>
     <description>聚焦 Agent 架构与自进化、训练与推理方法、推理成本、模型与评测的真实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 技术雷达 · 2027-01-02</title>
+      <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2027-01-02.md</link>
+      <guid isPermaLink="true">https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2027-01-02.md</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0800</pubDate>
+      <description>Robust-RSI 与 EvoCost 分别量化了自改进训练流水线故障回流与 harness 行为编辑降本；Timetable 以效率上下文把 agent serving 吞吐推至 2.1 倍；Agnes 3.1 Flash 与 Arcee Neo 开放超稀疏循环基座；中国《人工智能法（草案）》公布全文征求意见。</description>
+    </item>
     <item>
       <title>AI 技术雷达 · 2027-01-01</title>
       <link>https://github.com/WhyKathy/ai-tech-radar-daily/blob/main/daily/2027-01-01.md</link>
